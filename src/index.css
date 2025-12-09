@@ -1,0 +1,91 @@
+/* global styles + ensure leaflet images load OK */
+@import "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";
+
+* { box-sizing: border-box; }
+body, html, #root {
+  height: 100%;
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+/* background image (link you provided) */
+.appBackground {
+  min-height: 100vh;
+  background-image: url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj31WsyhC7fxq39jYJz0X5CkcW111iNZ4z2XBg6VX7GjlFDPZtwGkvfpYt-jhCsc0-ySC0Mk-iprfXQljv0MZigP4jdyRVZfVE1N4AOPwl2z7-0UuFM-CzX-rj6RTfiNu8FuwzfOi9gZl-Ma2ojIVGSDkzabmbvtpJcH69NvIy0ICOpU-0Q6JgUQfj1/s1600/1.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* centered container used by login / boxes */
+.containerCard {
+  width: 360px;
+  max-width: 95%;
+  background: rgba(255,255,255,0.95);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* buttons */
+.btn {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+.btn-primary { background: #1976d2; color: white; }
+.btn-ghost { background: transparent; color: #1976d2; border: 1px solid #1976d2; }
+.btn-danger { background: #d32f2f; color: white; }
+
+/* small inputs */
+input[type="text"], input[type="password"], input[type="date"], input[type="time"], select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* home layout */
+.homeHeader {
+  display:flex;
+  justify-content: space-between;
+  align-items:center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.homeTitle { font-size: 20px; margin: 0; color: #222; }
+.topActions { display:flex; gap:8px; }
+
+/* map full height container (inside page) */
+.mapWrapper {
+  width: 900px; max-width: 95vw;
+  height: 60vh;
+  margin: 12px auto;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid rgba(0,0,0,0.08);
+}
+
+/* booking UI */
+.bookingPanel {
+  width: 520px; max-width: 95vw;
+  margin: 12px auto;
+  background: white;
+  padding: 14px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+.bookingListItem {
+  border: 1px solid #eee;
+  padding: 8px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  display:flex; justify-content: space-between; align-items:center;
+}
+.small { font-size: 12px; color:#666; }

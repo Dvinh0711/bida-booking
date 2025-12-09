@@ -1,0 +1,39 @@
+.bookingContainer {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnhsLg4uvorGzSdFmaXKEKsi6R3S4MQ9trHg&s");
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.bookingBox {
+  width: 420px;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+
+.bookingBox input,
+.bookingBox select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.bookingBox button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #0077ff;
+  color: white;
+  cursor: pointer;
+}
+
+.backBtn {
+  background: #555 !important;
+  
+}
